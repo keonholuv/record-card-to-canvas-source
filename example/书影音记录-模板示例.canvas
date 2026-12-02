@@ -1,0 +1,655 @@
+{
+  "nodes": [
+    {
+      "id": "0ea08556d169013e",
+      "type": "group",
+      "x": 4160,
+      "y": -320,
+      "width": 1620,
+      "height": 1240,
+      "color": "2",
+      "label": "2026 Travel · 旅行区"
+    },
+    {
+      "id": "b1c2d3e4f5a60002",
+      "type": "group",
+      "x": 640,
+      "y": -320,
+      "width": 1620,
+      "height": 754,
+      "color": "5",
+      "label": "2026 Books · 书籍区"
+    },
+    {
+      "id": "b1c2d3e4f5a60001",
+      "type": "group",
+      "x": -1220,
+      "y": -320,
+      "width": 1620,
+      "height": 754,
+      "color": "1",
+      "label": "2026 Movies · 电影区"
+    },
+    {
+      "id": "a55fb9325beb590e",
+      "type": "group",
+      "x": 6080,
+      "y": -320,
+      "width": 1620,
+      "height": 754,
+      "color": "3",
+      "label": "2026 Podcast · 播客区"
+    },
+    {
+      "id": "2ef2f236a0b588e4",
+      "type": "group",
+      "x": 2400,
+      "y": -320,
+      "width": 1620,
+      "height": 754,
+      "color": "6",
+      "label": "2026 TV · 剧集区"
+    },
+    {
+      "id": "03f734bd5401551b",
+      "type": "group",
+      "x": 7840,
+      "y": -320,
+      "width": 1620,
+      "height": 754,
+      "color": "4",
+      "label": "2026 Tech · 技术区"
+    },
+    {
+      "id": "b1c2d3e4f5a60016",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 星际穿越</h2>\n\n<p align=\"center\">克里斯托弗·诺兰</p>\n\n![](封面/电影/星际穿越.jpg)\n\n> 二刷依旧有效",
+      "x": -662,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60017",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 布达佩斯大饭店</h2>\n\n<p align=\"center\">韦斯·安德森</p>\n\n![](封面/电影/布达佩斯大饭店.jpg)\n\n> 韦斯·安德森式甜点",
+      "x": -398,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60013",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 芭比</h2>\n\n<p align=\"center\">格蕾塔·葛韦格</p>\n\n![](封面/电影/芭比.jpg)\n\n> 比预期有趣得多",
+      "x": -134,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60014",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 蜘蛛侠：平行宇宙</h2>\n\n<p align=\"center\">鲍勃·佩斯凯蒂 / 彼得·拉姆齐</p>\n\n![](封面/电影/蜘蛛侠：平行宇宙.jpg)\n\n> 美术风格 opening 到了",
+      "x": 130,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60011",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 沙丘</h2>\n\n<p align=\"center\">丹尼斯·维伦纽瓦</p>\n\n![](封面/电影/沙丘.jpg)\n\n> 三小时的沉浸",
+      "x": -1190,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60012",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 奥本海默</h2>\n\n<p align=\"center\">克里斯托弗·诺兰</p>\n\n![](封面/电影/奥本海默.jpg)\n\n> 看完沉默了很久",
+      "x": -926,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60015",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 瞬息全宇宙</h2>\n\n<p align=\"center\">关家永 / 丹尼尔·施纳特</p>\n\n![](封面/电影/瞬息全宇宙.jpg)\n\n> 混乱但真诚",
+      "x": -1190,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60018",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 银翼杀手 2049</h2>\n\n<p align=\"center\">丹尼斯·维伦纽瓦</p>\n\n![](封面/电影/银翼杀手2049.jpg)\n\n> 每个镜头都能当壁纸",
+      "x": -926,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60019",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 寄生虫</h2>\n\n<p align=\"center\">奉俊昊</p>\n\n![](封面/电影/寄生虫.jpg)\n\n> 后半段窒息",
+      "x": -662,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a6001a",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 请以你的名字呼唤我</h2>\n\n<p align=\"center\">卢卡·瓜达尼诺</p>\n\n![](封面/电影/请以你的名字呼唤我.jpg)\n\n> 夏天的质感",
+      "x": -398,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "f6c8c1ca516ec39e",
+      "type": "text",
+      "text": "<h2 align=\"center\">2025 圣诞快乐，劳伦斯先生</h2>\n\n<p align=\"center\">大岛渚</p>\n\n![](封面/电影/圣诞快乐，劳伦斯先生.jpg)\n\n> 基于二战背景下在爪哇岛的日军带英国和荷兰的俘虏故事",
+      "x": -134,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "1"
+    },
+    {
+      "id": "b1c2d3e4f5a60021",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 置身事内</h2>\n\n<p align=\"center\">兰小欢</p>\n\n![](封面/书籍/置身事内.jpg)\n\n> 把中国经济讲透了",
+      "x": 670,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60028",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 万历十五年</h2>\n\n<p align=\"center\">黄仁宇</p>\n\n![](封面/书籍/万历十五年.jpg)\n\n> 从一年看整个制度",
+      "x": 670,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60022",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 思考，快与慢</h2>\n\n<p align=\"center\">丹尼尔·卡尼曼</p>\n\n![](封面/书籍/思考，快与慢.jpg)\n\n> 慢下来才看得见",
+      "x": 934,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60025",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 原则</h2>\n\n<p align=\"center\">瑞·达利欧</p>\n\n![](封面/书籍/原则.jpg)\n\n> 方法论胜过结论",
+      "x": 934,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60024",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 亲密关系</h2>\n\n<p align=\"center\">罗兰·米勒</p>\n\n![](封面/书籍/亲密关系.jpg)\n\n> 适合反复翻",
+      "x": 1726,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60027",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 被讨厌的勇气</h2>\n\n<p align=\"center\">岸见一郎 / 古贺史健</p>\n\n![](封面/书籍/被讨厌的勇气.jpg)\n\n> 课题分离，受用",
+      "x": 1990,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60026",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 人类简史</h2>\n\n<p align=\"center\">尤瓦尔·赫拉利</p>\n\n![](封面/书籍/人类简史.jpg)\n\n> 视角比知识更值钱",
+      "x": 1198,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60023",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 娱乐至死</h2>\n\n<p align=\"center\">尼尔·波兹曼</p>\n\n![](封面/书籍/娱乐至死.jpg)\n\n> 提前十几年预言了短视频",
+      "x": 1462,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "b1c2d3e4f5a60029",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 枪炮、病菌与钢铁</h2>\n\n<p align=\"center\">贾雷德·戴蒙德</p>\n\n![](封面/书籍/枪炮、病菌与钢铁.jpg)\n\n> 地理决定论的边界",
+      "x": 1198,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "8a09789f1370efe1",
+      "type": "text",
+      "text": "<h2 align=\"center\">2025 太白金星有点烦</h2>\n\n<p align=\"center\">马伯庸</p>\n\n![](封面/书籍/太白金星有点烦.jpg)\n\n> 西游故事反应职场与领导关系",
+      "x": 1462,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "3ad8b1ab167a3a0d",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 老三国演义</h2>\n\n<p align=\"center\">王扶林</p>\n\n![](封面/剧集/老三国演义.jpg)\n\n> 一句话评价",
+      "x": 2694,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "629a1a8883f4d96d",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 生活大爆炸</h2>\n\n<p align=\"center\">查克·洛尔 / 比尔·普拉迪</p>\n\n![](封面/剧集/生活大爆炸.jpg)\n\n> 一句话评价",
+      "x": 2694,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "e7ab48ae29207220",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 西游记</h2>\n\n<p align=\"center\">杨洁</p>\n\n![](封面/剧集/西游记.jpg)\n\n> 一句话评价",
+      "x": 2958,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "4b6cb4f5f5453bbf",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 大明王朝1566</h2>\n\n<p align=\"center\">张黎</p>\n\n![](封面/剧集/大明王朝1566.jpg)\n\n> 一句话评价",
+      "x": 3486,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "186ac1ba6a0b40e2",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 我可能不会爱你</h2>\n\n<p align=\"center\">瞿友宁</p>\n\n![](封面/剧集/我可能不会爱你.jpg)\n\n> 一句话评价",
+      "x": 3750,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "2f23f78ef6362278",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 今天是太阳雨</h2>\n\n<p align=\"center\">猫的树</p>\n\n![](封面/剧集/今天是太阳雨.jpg)\n\n> 一句话评价",
+      "x": 2430,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "a70d47ecb80de73b",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 摩登家庭</h2>\n\n<p align=\"center\">克里斯托弗·洛伊德 / 史蒂文·莱维坦</p>\n\n![](封面/剧集/摩登家庭.jpg)\n\n> 一句话评价",
+      "x": 2430,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "92505f6863760680",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 俗女养成记</h2>\n\n<p align=\"center\">严艺文 / 陈长纶</p>\n\n![](封面/剧集/俗女养成记.jpg)\n\n> 一句话评价",
+      "x": 2958,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "b212284aea5008dd",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 雍正王朝</h2>\n\n<p align=\"center\">胡玫</p>\n\n![](封面/剧集/雍正王朝.jpg)\n\n> 一句话评价",
+      "x": 3222,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "6"
+    },
+    {
+      "id": "4f9ceaac061dd77f",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 珠海</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4718,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "235aabfbb411a6e3",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 北京</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4982,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "e6161b5159db73b2",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 郑州</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4454,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "2b744c46ee900f25",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 西安</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4718,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "d3645b690da3ada4",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 长沙</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4982,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "98dab3809b446d7b",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 中国香港</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4190,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "dfe9d4bfb1541d9a",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 中国澳门</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4454,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "18917e57f244a25f",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 洛阳</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5246,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "3ce10c566c750481",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 盐城</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5510,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "b4c2f99f47c15727",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 宜昌</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4190,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "8027372666f8f935",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 纵横四海</h2>\n\n<p align=\"center\">携隐 Melody</p>\n\n![](封面/播客/纵横四海.jpg)\n\n> 一句话评价",
+      "x": 6110,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "3"
+    },
+    {
+      "id": "d8dd05d0ba3b42b8",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 放学以后</h2>\n\n<p align=\"center\">莫不谷 / 霸王花 / 金钟罩</p>\n\n![](封面/播客/放学以后.jpg)\n\n> 一句话评价",
+      "x": 6374,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "3"
+    },
+    {
+      "id": "b1c2d3e4f5a60010",
+      "type": "file",
+      "file": "Templates/使用说明.md",
+      "x": -2120,
+      "y": -360,
+      "width": 560,
+      "height": 4920,
+      "color": "6"
+    },
+    {
+      "id": "bc7e15dea6bc7565",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 上海</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5246,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "f7a63cd5119c738c",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 武汉</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5510,
+      "y": 69,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "01af7db0d9e52cdb",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 杭州</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5510,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "b5d73663bcfa167b",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 蓬莱</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 5246,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "c30af1b535079179",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 威海</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4982,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "8a39f33cbe0201fb",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 烟台</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4718,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "c7c4c50ae4c3c421",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 南京</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4454,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "193ddb74df8eda52",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 新乡</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 4190,
+      "y": 400,
+      "width": 240,
+      "height": 310,
+      "color": "2"
+    },
+    {
+      "id": "e86d755ddfbf353b",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 日谈公园</h2>\n\n<p align=\"center\">李叔 / 小日</p>\n\n![](封面/播客/日谈公园.jpg)\n\n> 一句话评价",
+      "x": 6660,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "3"
+    },
+    {
+      "id": "8b67f10cd1412523",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 AI类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 7870,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "a130b66324768e75",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 前端类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 8134,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "a8ee0e4f57885b60",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 移动端类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 8398,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "cddde38d57040be3",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 全栈类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 8662,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "4c89366dc8d89690",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 二三维类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 8926,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "9395d5336e6e194a",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 AI工具类</h2>\n\n【封面】\n\n> 一句话评价",
+      "x": 9200,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "6b6a1362808ceee5",
+      "type": "text",
+      "text": "<h2 align=\"center\">2026 TED Talk</h2>\n\n<p align=\"center\">TED</p>\n\n![](封面/播客/TEDTalk.jpg)\n\n> 一句话评价",
+      "x": 6946,
+      "y": -265,
+      "width": 240,
+      "height": 310,
+      "color": "3"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "record-card-to-canvas",
+  "name": "Record Card to Canvas",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Convert Markdown record cards into compact text cards on a Canvas, sorted into colored groups by type.",
+  "author": "keonholuv",
+  "isDesktopOnly": false
+}
